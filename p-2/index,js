@@ -1,0 +1,27 @@
+// Input string
+let str = 'world';
+
+// Initialize reversed string
+let reversed = "";
+
+// Loop from end to start
+for (let i = str.length - 1; i >= 0; i--) {
+    reversed += str[i];
+}
+
+// Output
+console.log("Reversed string:", reversed);
+
+// // Input string
+// let str = 'hello';
+
+// // Initialize reversed string
+// let reversed = "";
+
+// // Loop from end to start
+// for (let i = str.length - 1; i >= 0; i--) {
+//     reversed += str[i];
+// }
+
+// // Output
+// console.log("Reversed string:", reversed);
